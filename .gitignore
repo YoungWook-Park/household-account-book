@@ -1,0 +1,15 @@
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# .NET
+MoneyBook.Api/bin/
+MoneyBook.Api/obj/
+
+# IDE
+.vs/
+.vscode/
+
+# Secrets / local config
+MoneyBook.Api/appsettings.Development.json
+

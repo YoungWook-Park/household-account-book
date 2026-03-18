@@ -1,0 +1,6 @@
+@MoneyBook.Api_HostAddress = http://localhost:5197
+
+GET {{MoneyBook.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
